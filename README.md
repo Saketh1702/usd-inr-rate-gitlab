@@ -4,6 +4,6 @@
 
 | Base | Target | Rate  |
 |:----:|:------:|:-----:|
-| USD  | INR    | 92.9446 |
+| USD  | INR    | 93.1533 |
 
 _Last updated: _
